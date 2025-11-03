@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>File Converter</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Convert</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="converter">
+            <h2>Upload and Convert Your Files</h2>
+            <input type="file" id="fileInput">
+            <select id="outputFormat">
+                <option value="pdf">PDF</option>
+                <option value="docx">DOCX</option>
+                <option value="jpg">JPG</option>
+                <option value="png">PNG</option>
+                <!-- Add more options as needed -->
+            </select>
+            <button id="convertButton">Convert</button>
+            <div id="progress"></div>
+            <div id="result"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 File Converter</p>
+    </footer>
+    <script src="scripts.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.3.1/jspdf.umd.min.js"></script>
+</body>
+</html>
